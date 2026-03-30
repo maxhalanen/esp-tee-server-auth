@@ -1,0 +1,23 @@
+dependencies:
+  idf:
+    source:
+      type: idf
+    version: 5.5.2
+  tee_attestation:
+    dependencies: []
+    source:
+      path: /home/max/esp/esp-idf-5.5.2/components/esp_tee/subproject/components/tee_attestation
+      type: local
+    version: '*'
+  tee_sec_storage:
+    dependencies: []
+    source:
+      path: /home/max/esp/esp-idf-5.5.2/components/esp_tee/subproject/components/tee_sec_storage
+      type: local
+    version: '*'
+direct_dependencies:
+- tee_attestation
+- tee_sec_storage
+manifest_hash: c0e24a9e2c937baf793c2da80688862059fdd54328094976ac44a39e80e95b77
+target: esp32c6
+version: 2.0.0
